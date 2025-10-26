@@ -58,11 +58,9 @@ http://localhost:8080
 Trigger the DAG
 Open Airflow web UI.
 
-Locate your DAG (e.g., sp500_etl_dag).
-
 Click Trigger DAG.
 
-☁️ Technologies Used
+ Technologies Used
 Component	Technology
 Orchestration	Apache Airflow
 Data Extraction	Wikipedia, Yahoo Finance API
@@ -73,10 +71,6 @@ Scheduling & Automation	Airflow DAGs
 
  Output
 CSV Files uploaded to AWS S3.
-
-Snowflake Table containing transformed, ready-to-query S&P 500 data.
-
-
 
 👤 Author
 Muhammad Faizan Sajid
